@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+grad-cam
+huggingface_hub
+matplotlib
+numpy
+pandas
+Pillow
+scikit-learn
+streamlit
+timm
+torch==2.11.0+cu128
+torchinfo
+torchview
+torchvision==0.26.0+cu128
+tqdm
